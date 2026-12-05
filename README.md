@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m a 1st year Btech CSE student at Christ College of Engineering<br>
+🔭 I’m a 2nd year Btech CSE student at Christ College of Engineering<br>
 
 
 ## 🌐 Socials:
